@@ -1,2 +1,2 @@
 # Felmeta-first-portfolio-
-I AM WEBSITE DEVELOPER 
+I AM beginner WEBSITE DEVELOPER 
