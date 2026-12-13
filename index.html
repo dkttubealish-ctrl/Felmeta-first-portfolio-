@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="My personal portfolio featuring web development, business applications and online stores.">
+
+    <title>My Portfolio | Web Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                My<span>Portfolio</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hello, I'm a
+                <span>Web Developer</span>
+            </h1>
+
+            <p>
+                I'm passionate about creating beautiful,
+                responsive and user-friendly websites,
+                business applications and online stores.
+            </p>
+
+            <a href="#projects" class="button">
+                Explore My Projects
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT ME -->
+    <section class="section" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-content">
+
+            <p>
+                I'm a beginner web developer passionate about
+                creating beautiful, responsive and user-friendly
+                websites.
+            </p>
+
+            <p>
+                I'm learning and improving my skills every day.
+                My goal is to build professional websites,
+                web applications and digital business solutions.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+
+        <h2>My Services</h2>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <h3>Web Development</h3>
+
+                <p>
+                    Building responsive and modern websites.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Web Applications</h3>
+
+                <p>
+                    Creating useful and interactive web apps.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>E-commerce</h3>
+
+                <p>
+                    Designing online stores for businesses.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <!-- BUSINESS APP -->
+            <article class="project-card">
+
+                <img
+                    src="images/business-app.png"
+                    alt="Business management application"
+                    loading="lazy">
+
+                <div class="project-info">
+
+                    <h3>Business App</h3>
+
+                    <p>
+                        A business management application
+                        concept for sales, customers and analytics.
+                    </p>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ONLINE STORE -->
+            <article class="project-card">
+
+                <img
+                    src="images/online-store.png"
+                    alt="Online shopping store"
+                    loading="lazy">
+
+                <div class="project-info">
+
+                    <h3>Online Store</h3>
+
+                    <p>
+                        An e-commerce website concept
+                        for displaying products and shopping online.
+                    </p>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- WEB APPLICATION -->
+            <article class="project-card">
+
+                <img
+                    src="images/web-app.png"
+                    alt="Modern web application"
+                    loading="lazy">
+
+                <div class="project-info">
+
+                    <h3>Web Application</h3>
+
+                    <p>
+                        A modern responsive web application
+                        with a clean user interface.
+                    </p>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>React</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-content">
+
+            <p>
+                Have a project in mind?
+                Let's work together.
+            </p>
+
+            <a href="mailto:your-email@example.com"
+                class="button">
+                Send Me an Email
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © <span id="year"></span>
+            My Portfolio. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
